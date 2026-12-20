@@ -1,0 +1,6 @@
+AI Gaze 万目收集 v0.20.3 · Minecraft 26.3 Fabric
+作者  8hzil129 - 我不是木头mutou
+
+万目收集免费，别花钱买！ciallo~
+本版改用 PolyForm Noncommercial 1.0.0，未经授权禁止倒卖、付费分发等商业用途。
+JAR 内附许可全文和署名，功能与 0.20.2 相同。
