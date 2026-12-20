@@ -7,7 +7,7 @@ Minecraft Java 版 26.3 的 Fabric 客户端模组。按 **J** 打开主页，�
 ## 安装
 
 1. 准备 Java 25、Minecraft 26.3、Fabric Loader 0.19.0 或更新版本和对应的 Fabric API。
-2. 从本仓库的 Releases 下载 `aigaze-0.20.3+mc26.3.jar`，放进当前实例的 `mods` 文件夹，移走旧版 AI Gaze。
+2. 从本仓库的 Releases 下载 `aigaze-0.20.4+mc26.3.jar`，放进当前实例的 `mods` 文件夹，移走旧版 AI Gaze。
 3. 启动游戏，按 **J** 打开菜单。多人游戏请遵守服务器规则。
 
 遇到问题请在 Issues 附上版本号、复现步骤和脱敏后的报错信息。
